@@ -1,0 +1,9 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+const heading = { depth: 2, slug: 'api:résumé/v1', text: 'Résumé API' };
+---
+<StarlightPage frontmatter={{ title: 'Custom heading ID' }} headings={[heading]}>
+  <h2 id={heading.slug}>{heading.text}</h2>
+  <p style="min-height: 100vh">Scroll space below the heading.</p>
+</StarlightPage>
